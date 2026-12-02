@@ -1,6 +1,6 @@
 # Hey, I'm Johannes 👋
 
-Cloud & DevOps Enthusiast from Germany. I'm passionate about cloud infrastructure, automation and everything that comes with it.
+Cloud and Platform Engineer by heart. Working at [inovex](https://www.inovex.de/). 💻
 
 ## 🔗 Links
 
